@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <img src="goot-logo.png" height="200" style="border-radius:10px;">
 
@@ -25,7 +27,7 @@ Currently, goot provides the following major analysis components (and more analy
 
 ## Get started
 
-Intall goot by
+Install goot by
 
 ```
 go get -u github.com/cokeBeer/goot
